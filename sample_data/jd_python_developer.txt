@@ -1,0 +1,20 @@
+Role Title: Junior Python Developer
+
+Role Overview:
+We are hiring a Junior Python Developer to build modular scripts, command-line utilities, and data/API processing workflows.
+
+Required Skills:
+- Python and Object-Oriented Programming (OOP)
+- File handling, JSON/CSV processing, and regular expressions
+- Error handling and input validation
+- Git
+
+Preferred Qualifications:
+- Experience integrating external REST or AI APIs
+- Familiarity with virtual environments and requirements.txt
+
+Key Responsibilities:
+- Write clean, maintainable, and modular Python code.
+- Validate inputs and handle runtime errors gracefully.
+- Test applications and document usage instructions.
+-

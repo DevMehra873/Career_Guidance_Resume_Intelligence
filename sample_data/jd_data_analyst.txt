@@ -1,0 +1,23 @@
+Role Title: Junior Data Analyst
+
+Role Overview:
+We are looking for a Junior Data Analyst to clean, analyze, and visualize structured datasets to support business and operational decisions.
+
+Required Skills:
+- Python, Pandas, NumPy
+- SQL and relational databases
+- Microsoft Excel
+- Data cleaning and exploratory data analysis (EDA)
+- Data visualization (Matplotlib, Seaborn, or Power BI)
+- Basic statistics and hypothesis testing
+
+Preferred Qualifications:
+- Experience presenting insights or reports to stakeholders
+- Familiarity with Git or version control
+- Academic or internship projects involving real-world datasets
+
+Key Responsibilities:
+- Query and clean raw data from multiple sources.
+- Identify trends, anomalies, and performance patterns.
+- Build clear charts, summaries, and analytical reports.
+-

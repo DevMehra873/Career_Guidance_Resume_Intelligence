@@ -1,0 +1,21 @@
+Role Title: Machine Learning Intern / Junior ML Engineer
+
+Role Overview:
+We are seeking a candidate with a strong foundation in Python and Machine Learning to help build, evaluate, and test predictive and NLP models.
+
+Required Skills:
+- Python, NumPy, Pandas
+- Scikit-learn and core Machine Learning algorithms
+- Natural Language Processing (NLP) basics (text preprocessing, tokenization, TF-IDF)
+- Model evaluation metrics (accuracy, precision, recall, F1-score)
+- Git
+
+Preferred Qualifications:
+- Experience working with LLM/Generative AI APIs
+- Familiarity with modular Python scripting and command-line tools
+
+Key Responsibilities:
+- Preprocess text and tabular datasets for modeling.
+- Train, compare, and evaluate ML/NLP models.
+- Document experiments, results, and limitations clearly.
+-
